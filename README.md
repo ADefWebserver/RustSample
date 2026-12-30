@@ -57,3 +57,7 @@ Open the dashboard link that it prints to see the program's output. The program 
 | `todo_app/build.rs` | Adds the icon to the Windows `.exe` |
 | `apphost.cs` | The Aspire AppHost |
 | `publish.ps1` | Builds the shareable `.exe` |
+
+## License
+
+[MIT](LICENSE)
