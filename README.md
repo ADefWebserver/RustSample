@@ -5,6 +5,8 @@ A small Rust workspace with two programs:
 - **My To-Do List** (`todo_app`): a desktop to-do app built with [egui](https://github.com/emilk/egui).
 - **Hello World** (`rust_sample`): a console program that runs on its own or under [Aspire](https://aspire.dev).
 
+![The My To-Do List window, showing three completed tasks and two left to do](docs/screenshot.png)
+
 ## Download the to-do app
 
 Get the Windows `.exe` from the [latest release](https://github.com/ADefWebserver/RustSample/releases/latest) and run it. There is nothing to install.
