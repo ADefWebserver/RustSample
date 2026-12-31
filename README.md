@@ -50,6 +50,16 @@ aspire start
 
 Open the dashboard link that it prints to see the program's output. The program prints one line and exits, so its state is **Finished**. To shut Aspire down, run `aspire stop`.
 
+### Rerun on every change
+
+The AppHost also has a `rust-sample-watch` resource, which uses [Bacon](https://dystroy.org/bacon/) to rebuild and rerun Hello World each time you save a change to its source. Install Bacon once:
+
+```powershell
+cargo install --locked bacon
+```
+
+Then start `rust-sample-watch` from the dashboard, or run `aspire resource rust-sample-watch start`. It doesn't start on its own, so you can skip Bacon if you don't need this.
+
 ## What's in the repo
 
 | Path | Contents |
